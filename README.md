@@ -25,6 +25,30 @@ Max-Heap (PriorityQueue): Efficiently ranks top-tier traffic data without a full
 
 Tech Stack
 Language: Java
+DATA STRUCTURES: QUICK SUMMARY
+Doubly Linked List
+
+Used for: The Back and Forward buttons.
+
+Why: It connects your history in a line, allowing you to move both ways easily without losing your place.
+
+HashMap (Hash Table)
+
+Used for: Counting visits for each site.
+
+Why: It finds a URL instantly (O(1)) and updates how many times you've visited it so the analytics stay fast.
+
+TreeMap (Red-Black Tree)
+
+Used for: The Bookmark Vault.
+
+Why: It automatically keeps your folders (categories) in alphabetical order, so you don't have to sort them manually.
+
+PriorityQueue (Binary Heap)
+
+Used for: The Top 5 Most Visited Sites.
+
+Why: It "extracts" the biggest numbers (most visits) to the top, making it super fast to show your favorite sites.
 
 UI Framework: Java Swing / AWT
 
